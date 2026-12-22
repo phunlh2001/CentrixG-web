@@ -1,8 +1,8 @@
 {
   "name": "rebuild",
   "private": true,
-  "version": "3.4.2",
-  "type": "module",
+  "version": "3.4.3",
+  "type": "module", 
   "main": "./out/main/index.cjs",
   "scripts": {
     "dev": "npm run dev:web",
